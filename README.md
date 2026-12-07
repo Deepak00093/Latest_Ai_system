@@ -9,7 +9,7 @@
 [![ONNX Runtime](https://img.shields.io/badge/Inference-ONNX%20Runtime%20C++-blue.svg)](https://onnxruntime.ai/)
 [![SQLite](https://img.shields.io/badge/Database-SQLite-lightgrey.svg)](https://www.sqlite.org/)
 
-An automated, ultra-fast **AI-Powered Face Recognition Attendance & Classroom Management System** engineered for schools, universities, and lecture halls. Combines **InsightFace SCRFD-2.5GF**, **ByteTrack Multi-Face Tracking**, **MiniFASNetV2 Deep Anti-Spoofing (PAD)**, **Two-Tier ArcFace ResNet-50 Matching**, and **CustomTkinter** to eliminate proxy attendance, detect digital screen/photo spoofs, enforce strict section isolation, and provide tamper-proof cryptographic audit logs.
+An automated, ultra-fast **AI-Powered Face Recognition Attendance & Classroom Management System** engineered for schools, universities, and lecture halls. Combines **InsightFace SCRFD-2.5GF**, **ByteTrack Multi-Face Tracking**, **MiniFASNetV2 Deep Anti-Spoofing (PAD)**, **Two-Tier ArcFace ResNet-50 Matching**, and **CustomTkinter** to eliminate proxy attendance, detect digital screen/photo spoofs, enforce strict section isolation and provide tamper-proof cryptographic audit logs.
 
 ---
 
